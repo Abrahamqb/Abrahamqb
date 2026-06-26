@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 250" width="100%" height="250">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0b0f19;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#111827;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e1b4b;stop-opacity:1" />
+    </linearGradient>
+
+    <!-- Grid Pattern -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.8" opacity="0.6"/>
+    </pattern>
+
+    <!-- Glowing Effects -->
+    <radialGradient id="glow" cx="80%" cy="30%" r="50%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:0.25" />
+      <stop offset="100%" style="stop-color:#6366f1;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="20%" cy="80%" r="40%">
+      <stop offset="0%" style="stop-color:#d946ef;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#d946ef;stop-opacity:0" />
+    </radialGradient>
+
+    <!-- Fonts Styles -->
+    <style>
+      .title { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 800; font-size: 32px; fill: #f8fafc; }
+      .fullname { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 800; font-size: 32px; fill: #818cf8; }
+      .subtitle { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 500; font-size: 16px; fill: #94a3b8; }
+      .location { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 400; font-size: 13px; fill: #64748b; }
+      .badge-text { font-family: 'Consolas', 'Courier New', monospace; font-size: 11px; fill: #f8fafc; font-weight: bold; }
+      .code-text { font-family: 'Consolas', 'Fira Code', 'Courier New', monospace; font-size: 12.5px; fill: #e2e8f0; }
+      .code-prompt { fill: #38bdf8; font-weight: bold; }
+      .code-keyword { fill: #f43f5e; font-weight: bold; }
+      .code-string { fill: #10b981; }
+      .code-comment { fill: #64748b; font-style: italic; }
+      .code-type { fill: #fbbf24; }
+      
+      /* Wave Animation */
+      @keyframes wave {
+        0% { transform: rotate(0deg); }
+        15% { transform: rotate(14deg); }
+        30% { transform: rotate(-8deg); }
+        45% { transform: rotate(14deg); }
+        60% { transform: rotate(-4deg); }
+        75% { transform: rotate(10deg); }
+        100% { transform: rotate(0deg); }
+      }
+      .wave {
+        display: inline-block;
+        transform-origin: 70% 70%;
+        animation: wave 2.5s infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="100%" height="100%" fill="url(#bgGrad)" />
+  <rect width="100%" height="100%" fill="url(#grid)" />
+
+  <!-- Ambient Glows -->
+  <circle cx="680" cy="70" r="180" fill="url(#glow)" />
+  <circle cx="150" cy="180" r="150" fill="url(#glow2)" />
+
+  <!-- LEFT SIDE: Profile Information -->
+  <g transform="translate(50, 60)">
+    <!-- Greeting -->
+    <text x="0" y="30" class="title">Hola, soy <tspan class="fullname">Abraham Quiros</tspan> 👋</text>
+    
+    <!-- Subtitle / Role -->
+    <text x="0" y="60" class="subtitle">Estudiante de Informática &amp; Futuro Ingeniero de Software</text>
+    
+    <!-- University / Location -->
+    <g transform="translate(0, 78)">
+      <!-- Uned Icon/Indicator -->
+      <circle cx="5" cy="5" r="4" fill="#10b981" />
+      <text x="15" y="9" class="location">UNED Costa Rica • Diplomado en Informática</text>
+    </g>
+
+    <!-- Interactive Badges Style (C# & Python) -->
+    <g transform="translate(0, 115)">
+      <!-- Python Badge -->
+      <rect x="0" y="0" width="75" height="24" rx="12" fill="#3572A5" />
+      <text x="37.5" y="15" text-anchor="middle" class="badge-text">Python</text>
+
+      <!-- C# Badge -->
+      <rect x="85" y="0" width="60" height="24" rx="12" fill="#178600" />
+      <text x="115" y="15" text-anchor="middle" class="badge-text">C#</text>
+
+      <!-- Rust (Learning) Badge -->
+      <rect x="153" y="0" width="105" height="24" rx="12" fill="#1e293b" stroke="#f97316" stroke-width="1.5" />
+      <text x="205.5" y="15" text-anchor="middle" class="badge-text" fill="#f97316">learning Rust</text>
+    </g>
+  </g>
+
+  <!-- RIGHT SIDE: Modern Terminal Code Window -->
+  <g transform="translate(480, 30)">
+    <!-- Terminal Background -->
+    <rect width="300" height="190" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+    <rect width="300" height="30" rx="12" fill="#1e293b" />
+    <!-- Clip bottom rounded corners for header -->
+    <path d="M 0,12 A 12,12 0 0 1 12,0 L 288,0 A 12,12 0 0 1 300,12 L 300,30 L 0,30 Z" fill="#1e293b" />
+
+    <!-- Terminal Window Controls -->
+    <circle cx="20" cy="15" r="6" fill="#ef4444" />
+    <circle cx="40" cy="15" r="6" fill="#f59e0b" />
+    <circle cx="60" cy="15" r="6" fill="#10b981" />
+    <text x="150" y="19" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#64748b" font-weight="bold">terminal @ abrahamqb</text>
+
+    <!-- Terminal Code / Content -->
+    <g transform="translate(20, 55)">
+      <!-- Line 1 -->
+      <text x="0" y="15" class="code-text">
+        <tspan class="code-prompt">$</tspan> <tspan class="code-keyword">neofetch</tspan> --user <tspan class="code-string">"abrahamqb"</tspan>
+      </text>
+
+      <!-- Line 2 -->
+      <text x="0" y="38" class="code-text">
+        <tspan class="code-type">OS</tspan>: Costa Rica 🇨🇷
+      </text>
+
+      <!-- Line 3 -->
+      <text x="0" y="58" class="code-text">
+        <tspan class="code-type">Study</tspan>: UNED CR
+      </text>
+
+      <!-- Line 4 -->
+      <text x="0" y="78" class="code-text">
+        <tspan class="code-type">Main</tspan>: Python, C# 🐍 ⚙️
+      </text>
+
+      <!-- Line 5 -->
+      <text x="0" y="98" class="code-text">
+        <tspan class="code-type">Learning</tspan>: Rust, Web Dev (JS/CSS)
+      </text>
+
+      <!-- Line 6 -->
+      <text x="0" y="118" class="code-text">
+        <tspan class="code-type">Goal</tspan>: Software Engineer 🚀
+      </text>
+    </g>
+  </g>
+</svg>
