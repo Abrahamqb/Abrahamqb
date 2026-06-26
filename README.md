@@ -4,7 +4,7 @@
 
 ---
 
-### 👋 ¡Hola! Soy Abraham Quirós
+###  ¡Hola! Soy Abraham Quirós
 
 Estudiante costarricense apasionado por la tecnología, el desarrollo de software y la resolución de problemas lógicos a través del código. Actualmente estoy cursando el **Diplomado en Informática** en la **UNED (Universidad Estatal a Distancia de Costa Rica)**, con la meta de convertirme en **Ingeniero Informático**. 
 
@@ -12,7 +12,7 @@ Constantemente busco expandir mis horizontes y aprender nuevas herramientas, len
 
 ---
 
-### 🛠️ Tecnologías y Herramientas
+###  Tecnologías y Herramientas
 
 <table align="center" border="0">
   <tr>
@@ -42,7 +42,7 @@ Constantemente busco expandir mis horizontes y aprender nuevas herramientas, len
 
 ---
 
-### 📊 Estadísticas de GitHub
+###  Estadísticas de GitHub
 
 <p align="center">
   <a href="https://github.com/Abrahamqb">
@@ -61,24 +61,12 @@ Constantemente busco expandir mis horizontes y aprender nuevas herramientas, len
 
 ---
 
-### 🚀 Proyectos Destacados
+###  Conectemos
 
-Aquí algunos de los proyectos en los que he estado trabajando recientemente:
+Si deseas conversar sobre algún proyecto o simplemente charlar sobre programación:
 
-*   **[HandController](https://github.com/Abrahamqb/HandController)** 🐍  
-    *Proyecto en Python enfocado en control por gestos usando visión por computadora.*
-*   **[OpenSteam](https://github.com/Abrahamqb/OpenSteam)** 🎮  
-    *Un proyecto interesante para explorar APIs o automatización relacionada con gaming.*
-
----
-
-### 📫 Conectemos
-
-Si deseas conversar sobre algún proyecto, estudios en la UNED, o simplemente charlar sobre programación:
-
-- 💬 Puedes contactarme a través de mi perfil de **[GitHub](https://github.com/Abrahamqb)**.
-- 🎓 Compartir conocimientos sobre el **Diplomado de Informática** y desarrollo en Costa Rica.
-- ⚡ *Fun fact:* Cuando no estoy programando en Python o C#, me divierto explorando la seguridad del desarrollo web y aprendiendo la robustez de Rust.
+- Puedes contactarme a través de mi perfil de **[GitHub](https://github.com/Abrahamqb)**.
+- *Fun fact:* Cuando no estoy programando en Python o C#, me divierto explorando la seguridad del desarrollo web y aprendiendo la robustez de Rust.
 
 <p align="center">
   <sub>Diseñado con ❤️ por Abrahamqb</sub>
